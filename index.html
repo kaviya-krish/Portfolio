@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaviya | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="futuristic-bg">
+  <div class="mesh"></div>
+  <div class="particles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+</div>
+
+<nav>
+  <div class="logo"></div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="theme-toggle" id="modeToggle">
+    <i class="fas fa-moon"></i>
+  </div>
+</nav>
+
+<section id="home" class="home">
+  <div class="home-content">
+    <h1>Welcome to My Portfolio Website</h1>
+    <h2>Hi, I'm Kaviya</h2>
+    <h3><span class="typing"></span></h3>
+    <div class="social-icons">
+      <a href="https://leetcode.com/u/N_KAVIYA/" target="_blank" title="LeetCode">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode">
+      </a>
+      <a href="https://github.com/kaviya-krish" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/kaviya006" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:kavikrish006@gmail.com" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-wrapper">
+
+    <div class="about-img-col">
+      <div class="about-img-frame">
+        <div class="img-ring ring1"></div>
+        <div class="img-ring ring2"></div>
+        <div class="image-circle">
+          <img src="Kaviya.jpeg" alt="Kaviya">
+        </div>
+        <div class="img-tag">
+          <i class="fas fa-map-marker-alt"></i> Tamil Nadu, India
+        </div>
+      </div>
+      <div class="about-mini-stats">
+        <div class="mini-stat">
+          <span class="mini-num">6+</span>
+          <span class="mini-label">Projects</span>
+        </div>
+        <div class="mini-stat">
+          <span class="mini-num">7+</span>
+          <span class="mini-label">Tools</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-right-col">
+      <div class="terminal-card">
+        <div class="terminal-topbar">
+          <div class="terminal-dots">
+            <span class="tdot red"></span>
+            <span class="tdot yellow"></span>
+            <span class="tdot green"></span>
+          </div>
+          <span class="terminal-title">kaviya@portfolio ~ bio.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p class="t-output">Kaviya N &mdash; ECE Student &amp; UI/UX and Web Development Enthusiast</p>
+          <br>
+          <p class="t-output">A passionate <span class="t-highlight">Electronics and Communication </span></p>
+          <p class="t-output">Engineering student with a strong interest in</p>
+          <p class="t-output"><span class="t-highlight">software development</span> and <span class="t-highlight">UI/UX design.</span></p>
+          <p class="t-output">Skilled in Java &amp; web development, driven to build</p>
+          <p class="t-output">clean, user-focused, innovative solutions.</p>
+          <br>
+          </div>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-card-header">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Education</span>
+        </div>
+        <div class="edu-timeline">
+          <div class="edu-line-item">
+            <div class="edu-dot"></div>
+            <div class="edu-line-content">
+              <span class="edu-year">School</span>
+              <span class="edu-name">St. Antony's Girls Higher Secondary School</span>
+            </div>
+          </div>
+          <div class="edu-connector"></div>
+          <div class="edu-line-item">
+            <div class="edu-dot active"></div>
+            <div class="edu-line-content">
+              <span class="edu-year">College &mdash; Present</span>
+              <span class="edu-name">Dr. Mahalingam College of Engineering and Technology</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="interest-row">
+        <span class="int-tag"><i class="fas fa-palette"></i> UI/UX Design</span>
+        <span class="int-tag"><i class="fas fa-code"></i> Web Dev</span>
+        <span class="int-tag"><i class="fas fa-microchip"></i> ECE</span>
+        <span class="int-tag"><i class="fas fa-database"></i> SQL</span>
+        <span class="int-tag"><i class="fas fa-mobile-alt"></i> App Dev</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-dashboard">
+
+    <div class="skills-sidebar">
+      <div class="sidebar-label">DASHBOARD</div>
+      <button class="skill-tab active" data-tab="technical">
+        <i class="fas fa-code"></i><span>Technical Skills</span>
+        <div class="tab-indicator"></div>
+      </button>
+      <button class="skill-tab" data-tab="soft">
+        <i class="fas fa-brain"></i><span>Soft Skills</span>
+        <div class="tab-indicator"></div>
+      </button>
+      <button class="skill-tab" data-tab="tools">
+        <i class="fas fa-tools"></i><span>Tools &amp; Tech</span>
+        <div class="tab-indicator"></div>
+      </button>
+      <button class="skill-tab" data-tab="resume">
+        <i class="fas fa-file-alt"></i><span>Resume</span>
+        <div class="tab-indicator"></div>
+      </button>
+    </div>
+
+    <div class="skills-panel-area">
+
+      <div class="skill-content active" id="tab-technical">
+        <div class="panel-topbar">
+          <div class="topbar-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <span class="topbar-title">technical_skills.config</span>
+        </div>
+        <div class="tech-rows">
+          <div class="tech-row">
+            <div class="tech-row-label"><i class="fas fa-terminal"></i> Programming Languages</div>
+            <div class="tech-tags">
+              <span class="tag-pill">C</span><span class="tag-pill">Java</span><span class="tag-pill">SQL</span>
+            </div>
+          </div>
+          <div class="tech-row">
+            <div class="tech-row-label"><i class="fas fa-globe"></i> Web Technologies</div>
+            <div class="tech-tags">
+              <span class="tag-pill">HTML</span><span class="tag-pill">CSS</span><span class="tag-pill">JavaScript</span>
+            </div>
+          </div>
+          <div class="tech-row">
+            <div class="tech-row-label"><i class="fas fa-book-open"></i> Core Subjects</div>
+            <div class="tech-tags">
+              <span class="tag-pill">OOP</span><span class="tag-pill">DBMS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-content" id="tab-soft">
+        <div class="panel-topbar">
+          <div class="topbar-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <span class="topbar-title">soft_skills.profile</span>
+        </div>
+        <div class="soft-list">
+          <div class="soft-item">
+            <div class="soft-left"><div class="soft-ico"><i class="fas fa-users"></i></div><span>Teamwork</span></div>
+            <div class="soft-bar-wrap"><div class="soft-bar"><div class="soft-fill" style="--w:90%"></div></div><span class="soft-pct">90%</span></div>
+          </div>
+          <div class="soft-item">
+            <div class="soft-left"><div class="soft-ico"><i class="fas fa-hourglass-half"></i></div><span>Consistency &amp; Patience</span></div>
+            <div class="soft-bar-wrap"><div class="soft-bar"><div class="soft-fill" style="--w:85%"></div></div><span class="soft-pct">85%</span></div>
+          </div>
+          <div class="soft-item">
+            <div class="soft-left"><div class="soft-ico"><i class="fas fa-random"></i></div><span>Adaptability</span></div>
+            <div class="soft-bar-wrap"><div class="soft-bar"><div class="soft-fill" style="--w:88%"></div></div><span class="soft-pct">88%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-content" id="tab-tools">
+        <div class="panel-topbar">
+          <div class="topbar-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <span class="topbar-title">tools_and_technologies.env</span>
+        </div>
+        <div class="tools-icon-grid">
+          <div class="tool-badge"><div class="tool-ico-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"></div><span>Figma</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap framer-ico"><i class="fas fa-bezier-curve"></i></div><span>Framer</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"></div><span>VS Code</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="filter:invert(1)"></div><span>GitHub</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB"></div><span>MATLAB</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL"></div><span>SQL</span></div>
+          <div class="tool-badge"><div class="tool-ico-wrap multisim-ico"><i class="fas fa-microchip"></i></div><span>Multisim</span></div>
+        </div>
+      </div>
+
+      <div class="skill-content" id="tab-resume">
+        <div class="panel-topbar">
+          <div class="topbar-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <span class="topbar-title">kaviya_resume.pdf</span>
+        </div>
+        <div class="resume-panel">
+          <div class="resume-preview-box">
+            <div class="resume-icon-big"><i class="fas fa-file-pdf"></i></div>
+            <h3>Kaviya's Resume</h3>
+            <p>Frontend Developer, UI/UX Designer &amp; App Developer</p>
+            <div class="resume-meta">
+              <span><i class="fas fa-graduation-cap"></i> B.E &mdash; Dr. Mahalingam College</span>
+              <span><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</span>
+              <span><i class="fas fa-envelope"></i> kavikrish006@gmail.com</span>
+            </div>
+            <a href="KAVIYA_N_Resume.pdf" target="_blank" class="download-cv-btn">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="proj-dashboard">
+    <div class="proj-dash-card">
+      <div class="proj-dash-icon sw"><i class="fas fa-laptop-code"></i></div>
+      <div class="proj-dash-info">
+        <span class="proj-dash-num" data-count="3">0</span>
+        <span class="proj-dash-label">Software Projects</span>
+      </div>
+      <div class="proj-dash-bar sw-bar"></div>
+    </div>
+    <div class="proj-dash-card">
+      <div class="proj-dash-icon hw"><i class="fas fa-microchip"></i></div>
+      <div class="proj-dash-info">
+        <span class="proj-dash-num" data-count="3">0</span>
+        <span class="proj-dash-label">Hardware Projects</span>
+      </div>
+      <div class="proj-dash-bar hw-bar"></div>
+    </div>
+    <div class="proj-dash-card">
+      <div class="proj-dash-icon total"><i class="fas fa-layer-group"></i></div>
+      <div class="proj-dash-info">
+        <span class="proj-dash-num" data-count="6">0</span>
+        <span class="proj-dash-label">Total Projects</span>
+      </div>
+      <div class="proj-dash-bar total-bar"></div>
+    </div>
+    <div class="proj-dash-card">
+      <div class="proj-dash-icon tools"><i class="fas fa-tools"></i></div>
+      <div class="proj-dash-info">
+        <span class="proj-dash-num" data-count="7">0</span>
+        <span class="proj-dash-label">Tools Used</span>
+      </div>
+      <div class="proj-dash-bar tools-bar"></div>
+    </div>
+  </div>
+
+  <div class="projects-wrapper">
+
+    <div class="proj-block">
+      <div class="proj-block-label">
+        <div class="proj-label-line"></div>
+        <span><i class="fas fa-laptop-code"></i> Software Projects</span>
+        <div class="proj-label-line"></div>
+      </div>
+      <div class="proj-grid">
+
+        <div class="proj-card sw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number">01</div>
+            <div class="proj-front-icon"><i class="fas fa-palette"></i></div>
+            <h4>UI/UX Design</h4>
+            <div class="proj-stack"><span>Figma</span><span>Framer</span></div>
+            <div class="proj-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back">
+            <div class="proj-back-num">01</div>
+            <h4>UI/UX Design</h4>
+            <p>Designed interactive interfaces for Sign-up, Restaurant Menu, and E-commerce platforms during Codsoft internship, focusing on modern design principles.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+        <div class="proj-card sw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number">02</div>
+            <div class="proj-front-icon"><i class="fas fa-chart-line"></i></div>
+            <h4>E-Commerce Analytics</h4>
+            <div class="proj-stack"><span>Python</span><span>SQL</span></div>
+            <div class="proj-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back">
+            <div class="proj-back-num">02</div>
+            <h4>E-Commerce Analytics</h4>
+            <p>Built a Python &amp; SQL-based system using Jupyter Notebook to analyze sales data, visualize revenue trends, top products, and payment methods.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+        <div class="proj-card sw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number">03</div>
+            <div class="proj-front-icon"><i class="fas fa-heartbeat"></i></div>
+            <h4>LifeAid</h4>
+            <div class="proj-stack"><span>Java</span><span>Healthcare</span></div>
+            <div class="proj-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back">
+            <div class="proj-back-num">03</div>
+            <h4>LifeAid</h4>
+            <p>Developed a solution for healthcare management including patient monitoring, emergency alerts, and data tracking for better care.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="proj-block">
+      <div class="proj-block-label">
+        <div class="proj-label-line hw"></div>
+        <span><i class="fas fa-microchip"></i> Hardware Projects</span>
+        <div class="proj-label-line hw"></div>
+      </div>
+      <div class="proj-grid">
+
+        <div class="proj-card hw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number hw">01</div>
+            <div class="proj-front-icon hw"><i class="fas fa-mobile-alt"></i></div>
+            <h4>Mobile Phone Detector</h4>
+            <div class="proj-stack hw"><span>Circuit</span><span>Security</span></div>
+            <div class="proj-arrow hw"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back hw">
+            <div class="proj-back-num hw">01</div>
+            <h4>Mobile Phone Detector</h4>
+            <p>Developed a device capable of detecting active mobile phones in restricted areas, helping enhance security and monitoring.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+        <div class="proj-card hw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number hw">02</div>
+            <div class="proj-front-icon hw"><i class="fas fa-tools"></i></div>
+            <h4>Reverse Engineering</h4>
+            <div class="proj-stack hw"><span>Firmware</span><span>Hardware</span></div>
+            <div class="proj-arrow hw"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back hw">
+            <div class="proj-back-num hw">02</div>
+            <h4>Reverse Engineering</h4>
+            <p>Studied internal circuitry and firmware of a set-top box to understand hardware-software interactions and signal processing.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+        <div class="proj-card hw" onclick="this.classList.toggle('open')">
+          <div class="proj-front">
+            <div class="proj-number hw">03</div>
+            <div class="proj-front-icon hw"><i class="fas fa-charging-station"></i></div>
+            <h4>RFID EV Charging</h4>
+            <div class="proj-stack hw"><span>RFID</span><span>IoT</span></div>
+            <div class="proj-arrow hw"><i class="fas fa-arrow-right"></i></div>
+          </div>
+          <div class="proj-back hw">
+            <div class="proj-back-num hw">03</div>
+            <h4>RFID EV Charging</h4>
+            <p>Designed a smart EV charging system with RFID-based authentication, enabling secure access, automated billing, and efficient energy management.</p>
+            <div class="proj-close-hint"><i class="fas fa-times"></i> Close</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-container">
+    <form class="contact-form" action="https://formspree.io/f/mqedyzdk" method="POST">
+      <div class="input-box">
+        <i class="fas fa-user"></i>
+        <input type="text" name="Name" placeholder="Full Name" required>
+      </div>
+      <div class="input-box">
+        <i class="fas fa-envelope"></i>
+        <input type="email" name="Email" placeholder="Email Address" required>
+      </div>
+      <div class="input-box textarea-box">
+        <i class="fas fa-comment-dots"></i>
+        <textarea name="Message" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="send-btn">Send Message</button>
+    </form>
+  </div>
+
+<footer class="footer">
+  <p>&copy; 2026 All Rights Reserved | Created by <strong>Kaviya</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
