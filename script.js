@@ -1,4 +1,4 @@
-const roles = ["Frontend Developer", "UI/UX Designer", "App Developer"];
+const roles = ["Fullstack Developer", "UI/UX Designer", "Data Analyst"];
 let index = 0;
 let char = 0;
 const typing = document.querySelector(".typing");
