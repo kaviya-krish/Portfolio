@@ -494,6 +494,166 @@ nav a:hover{ color:#00f0ff; }
 }
 .download-cv-btn:hover{ transform:scale(1.05); box-shadow:0 0 30px rgba(0,240,255,0.5); }
 
+.exp-dashboard{
+  max-width:1000px; margin:0 auto;
+  display:flex;
+  background:rgba(0,0,0,0.45);
+  border-radius:24px;
+  border:1px solid rgba(0,240,255,0.2);
+  box-shadow:0 0 60px rgba(0,191,255,0.12);
+  overflow:hidden;
+  backdrop-filter:blur(20px);
+  min-height:420px;
+}
+.exp-sidebar{
+  width:200px; flex-shrink:0;
+  background:rgba(0,0,0,0.4);
+  border-right:1px solid rgba(0,240,255,0.12);
+  padding:20px 0;
+  display:flex; flex-direction:column; gap:4px;
+}
+.exp-tab{
+  position:relative;
+  display:flex; align-items:center; gap:12px;
+  padding:14px 20px;
+  background:transparent; border:none;
+  color:rgba(255,255,255,0.45);
+  font-family:'Poppins',sans-serif;
+  font-size:14px; font-weight:500;
+  cursor:pointer; transition:0.3s;
+  text-align:left; width:100%;
+}
+.exp-tab i{ font-size:15px; width:18px; text-align:center; }
+.exp-tab-indicator{
+  position:absolute; right:0; top:50%;
+  transform:translateY(-50%);
+  width:3px; height:0;
+  background:#00f0ff; border-radius:3px 0 0 3px;
+  transition:height 0.3s ease;
+  box-shadow:0 0 8px #00f0ff;
+}
+.exp-tab:hover{ color:rgba(255,255,255,0.8); background:rgba(0,240,255,0.05); }
+.exp-tab.active{ color:#00f0ff; background:rgba(0,240,255,0.08); }
+.exp-tab.active .exp-tab-indicator{ height:60%; }
+
+.exp-panel-area{ flex:1; overflow:hidden; }
+.exp-content{ display:none; height:100%; animation:panelIn 0.35s ease; }
+.exp-content.active{ display:flex; flex-direction:column; }
+
+/* EXPERIENCE PANEL */
+.exp-body{ padding:28px 30px; display:flex; flex-direction:column; gap:20px; overflow-y:auto; }
+.exp-role-card{ display:flex; align-items:center; gap:16px; }
+.exp-role-icon{
+  width:50px; height:50px; flex-shrink:0;
+  border-radius:14px;
+  background:rgba(0,240,255,0.1);
+  border:1px solid rgba(0,240,255,0.3);
+  display:flex; align-items:center; justify-content:center;
+  font-size:20px; color:#00f0ff;
+}
+.exp-role-tag{ font-size:10px; color:rgba(0,240,255,0.7); letter-spacing:1.5px; }
+.exp-role-info h3{ font-size:17px; color:white; margin:4px 0 2px; }
+.exp-company{ font-size:12.5px; color:rgba(255,255,255,0.5); }
+
+.exp-desc{ font-size:13.5px; line-height:1.8; color:rgba(255,255,255,0.75); }
+
+.exp-skill-tags{ display:flex; flex-wrap:wrap; gap:9px; }
+.exp-skill-tags span{
+  padding:6px 16px; border-radius:30px; font-size:12.5px; font-weight:500;
+  background:rgba(0,191,255,0.1); border:1px solid rgba(0,191,255,0.35); color:#00bfff;
+}
+
+.exp-highlights{ display:flex; flex-direction:column; gap:10px; }
+.exp-highlights div{ display:flex; align-items:center; gap:10px; font-size:13px; color:rgba(255,255,255,0.75); }
+.exp-highlights i{ color:#00f0ff; font-size:13px; }
+
+.exp-cert-proof{
+  display:flex; align-items:center; gap:16px;
+  padding:16px; border-radius:14px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,240,255,0.15);
+}
+.exp-cert-proof-img{
+  width:90px; height:64px; flex-shrink:0; overflow:hidden;
+  border-radius:8px; border:1px solid rgba(0,240,255,0.3);
+}
+.exp-cert-proof-img img{ width:100%; height:100%; object-fit:cover; }
+.exp-cert-proof-label{ font-size:12.5px; color:rgba(0,240,255,0.8); display:flex; align-items:center; gap:8px; }
+
+/* CERTIFICATIONS PANEL */
+.cert-grid{ padding:28px 30px; display:flex; flex-wrap:wrap; gap:18px; overflow-y:auto; }
+.cert-card{
+  width:210px; padding:14px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,240,255,0.15);
+  transition:0.3s;
+}
+.cert-card:hover{ transform:translateY(-5px); border-color:rgba(0,240,255,0.4); box-shadow:0 10px 25px rgba(0,240,255,0.1); }
+.cert-img{ width:100%; height:130px; border-radius:10px; overflow:hidden; margin-bottom:12px; border:1px solid rgba(0,240,255,0.2); }
+.cert-img img{ width:100%; height:100%; object-fit:cover; }
+.cert-card h4{ font-size:13.5px; color:white; margin-bottom:4px; line-height:1.3; }
+.cert-card p{ font-size:11.5px; color:rgba(255,255,255,0.5); }
+
+/* ACHIEVEMENTS PANEL */
+.ach-list{ padding:28px 30px; display:flex; flex-direction:column; gap:18px; overflow-y:auto; }
+.ach-item{ display:flex; align-items:center; gap:16px; }
+.ach-icon{
+  width:44px; height:44px; flex-shrink:0; border-radius:12px;
+  background:rgba(0,240,255,0.08); border:1px solid rgba(0,240,255,0.22);
+  display:flex; align-items:center; justify-content:center; font-size:18px; color:#00f0ff;
+}
+.ach-info h4{ font-size:14px; color:white; margin-bottom:2px; }
+.ach-info p{ font-size:12px; color:rgba(255,255,255,0.5); }
+
+@media(max-width:768px){
+  .exp-dashboard{ flex-direction:column; min-height:unset; }
+  .exp-sidebar{ width:100%; flex-direction:row; padding:0; border-right:none; border-bottom:1px solid rgba(0,240,255,0.12); overflow-x:auto; }
+  .exp-tab{ flex:1; justify-content:center; padding:12px 8px; font-size:11px; min-width:90px; flex-direction:column; gap:5px; }
+  .exp-tab span{ font-size:10px; }
+  .exp-tab-indicator{ display:none; }
+  .exp-tab.active{ border-bottom:3px solid #00f0ff; }
+  .exp-body{ padding:16px; }
+  .cert-grid{ padding:16px; gap:14px; }
+  .cert-card{ width:100%; }
+  .ach-list{ padding:16px; }
+}
+
+.lightbox-overlay{
+  display:none;
+  position:fixed; inset:0;
+  background:rgba(0,0,0,0.9);
+  backdrop-filter:blur(8px);
+  z-index:5000;
+  justify-content:center;
+  align-items:center;
+  cursor:zoom-out;
+}
+.lightbox-overlay.active{ display:flex; }
+.lightbox-img{
+  max-width:90%; max-height:85%;
+  border-radius:10px;
+  border:1px solid rgba(0,240,255,0.3);
+  box-shadow:0 0 60px rgba(0,240,255,0.25);
+  animation:lightboxIn 0.25s ease;
+}
+@keyframes lightboxIn{
+  from{ opacity:0; transform:scale(0.9); }
+  to{ opacity:1; transform:scale(1); }
+}
+.lightbox-close{
+  position:absolute; top:26px; right:34px;
+  font-size:26px; color:white;
+  width:44px; height:44px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.2);
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer; transition:0.3s;
+}
+.lightbox-close:hover{ background:#00bfff; border-color:#00bfff; }
+.clickable-cert{ cursor:zoom-in; }
+
 .proj-dashboard{
   display:flex; flex-wrap:wrap; gap:16px;
   max-width:1100px; margin:0 auto 60px;

@@ -62,6 +62,40 @@ skillTabs.forEach(tab => {
   });
 });
 
+const expTabs = document.querySelectorAll(".exp-tab");
+const expContents = document.querySelectorAll(".exp-content");
+
+expTabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    const target = tab.getAttribute("data-exptab");
+    expTabs.forEach(t => t.classList.remove("active"));
+    expContents.forEach(c => c.classList.remove("active"));
+    tab.classList.add("active");
+    document.getElementById("exptab-" + target).classList.add("active");
+  });
+});
+
+const lightboxOverlay = document.getElementById("lightboxOverlay");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxClose = document.getElementById("lightboxClose");
+
+document.querySelectorAll(".clickable-cert").forEach(img => {
+  img.addEventListener("click", (e) => {
+    e.stopPropagation(); // prevents triggering proj-card flip logic if nested
+    lightboxImg.src = img.src;
+    lightboxOverlay.classList.add("active");
+  });
+});
+
+lightboxOverlay.addEventListener("click", () => {
+  lightboxOverlay.classList.remove("active");
+});
+
+lightboxClose.addEventListener("click", (e) => {
+  e.stopPropagation();
+  lightboxOverlay.classList.remove("active");
+});
+
 let counted = false;
 
 function animateCounters() {
